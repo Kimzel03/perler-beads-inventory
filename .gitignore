@@ -1,0 +1,14 @@
+# 构建产物 / 打包目录（体积大，不入库）
+_internal/
+_internal_broken_*/
+_backup_*/
+*.exe
+*.msi
+
+# 运行时生成
+__pycache__/
+*.pyc
+textures/_src/
+
+# 旧数据备份
+*.bak_*

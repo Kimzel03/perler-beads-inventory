@@ -1,0 +1,16 @@
+{
+ "bg": "#eef3ec",
+ "card": "#fbfdfa",
+ "field": "#e3ebdf",
+ "line": "#d3dfcd",
+ "accent": "#3f7d4e",
+ "text": "#22301f",
+ "sub": "#71856a",
+ "window": {
+  "zoomed": true,
+  "geometry": "1920x991+192+192"
+ },
+ "warn_threshold": 1.0,
+ "warn_unit": "袋",
+ "paper_cols": 6
+}

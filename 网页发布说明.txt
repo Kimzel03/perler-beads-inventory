@@ -1,0 +1,27 @@
+﻿把库存页发到网上（Cloudflare Pages，免费、免备案）
+====================================================
+
+前提：软件里点「导出网页」，得到 拼豆库存.html（本目录已有一份）
+
+步骤（约 3 分钟）
+1. 打开 https://dash.cloudflare.com 注册/登录（邮箱即可，免费）
+2. 左侧选 Workers & Pages → Create → Pages → Upload assets
+3. 项目名随便填，如 bead-stock
+4. 把 拼豆库存.html 拖进去，注意要改名为 index.html 再拖（首页必须是 index.html）
+5. 点 Deploy，等 10 秒左右
+6. 拿到网址，形如 https://bead-stock.pages.dev —— 把这个链接发给朋友即可
+
+之后更新库存
+1. 在软件里改数字 → 点「导出网页」→ 另存为 index.html
+2. 回到 Cloudflare 项目 → Create new deployment → 拖入新的 index.html → Deploy
+3. 朋友刷新页面就是最新数据
+
+说明
+· 链接是公开的：知道网址的人都能看，别放成本价、供应商等信息
+· 国内访问：Cloudflare Pages 一般能打开，速度中等；GitHub Pages 在国内常被墙，不推荐
+· 免费额度：静态站点不限流量，个人用完全够
+· 想用自己的域名（如 stock.xxx.com）：需要买域名（约 30–80 元/年），在 Cloudflare 里绑定即可
+
+替代方案（也可用）
+· Netlify：https://app.netlify.com/drop 直接把 index.html 拖进去，秒出链接
+· Vercel：https://vercel.com 类似
